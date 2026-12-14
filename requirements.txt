@@ -2,3 +2,5 @@ streamlit>=1.50
 groq>=0.11
 pandas
 tzdata
+python-docx
+reportlab
