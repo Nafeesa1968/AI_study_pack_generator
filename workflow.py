@@ -18,7 +18,7 @@ from typing import Any, Callable, Dict, Optional
 
 from groq import Groq
 
-DEFAULT_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+DEFAULT_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 MAX_SOURCE_CHARS = 22000
 MAX_TOKENS = 7000
 
